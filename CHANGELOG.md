@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.2 — 2026-12-23
+
+- Dashboard form embeds load `anchor-forms.js?v=3` with `data-anchor-form-token`. Form class names are now
+  `anchor-*` instead of `ctm-*`; a site's own CSS must use the new names before it takes this update.
+
 ## 1.2.1 — 2026-10-15
 - **Fix:** updates come from GitHub releases ONLY. The updater could fall back to the `main` branch when no release
   was visible, installing GitHub's raw source archive (dev files included) and, worse, unreleased code if `main`

@@ -98,9 +98,9 @@ echo $ac_cards_block
 					<p class="cta-form-intro"><?php esc_html_e( 'Tell us what you need and we\'ll be in touch to schedule a free, no-obligation visit. Most estimates come back within 12 hours.', 'anchor-framework' ); ?></p>
 					<?php // Token is per-site; the hardcoded one belonged to a different client. ?>
 					<?php if ( $ctm = apply_filters( 'ac_ctm_form_token', '' ) ) : ?>
-					<div data-ctm-form-token="<?php echo esc_attr( $ctm ); ?>" data-api-base="https://dashboard.anchorcorps.com/api"></div>
+					<div data-anchor-form-token="<?php echo esc_attr( $ctm ); ?>" data-api-base="https://dashboard.anchorcorps.com/api"></div>
 					<?php endif; ?>
-					<script src="https://dashboard.anchorcorps.com/ctm-forms/ctm-forms.js" async></script>
+					<script src="https://dashboard.anchorcorps.com/anchor-forms/anchor-forms.js?v=3" async></script>
 					<p class="cta-form-disclaimer"><?php esc_html_e( 'Your information is safe with us. We never sell or share your details — we only use them to get back to you about your home.', 'anchor-framework' ); ?></p>
 				</div>
 			</div>
