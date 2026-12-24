@@ -87,8 +87,8 @@ function ac_contact_sidebar_shortcode( $atts = array() ) {
 		<div class="contact-sidebar-form">
 			<div class="cta-form-title"><?php esc_html_e( 'Message us', 'anchor-framework' ); ?></div>
 			<p class="cta-form-intro"><?php esc_html_e( 'Send us a note and a real person from our team will get back to you — usually the same day.', 'anchor-framework' ); ?></p>
-			<div data-ctm-form-token="<?php echo esc_attr( $atts['form_token'] ); ?>" data-api-base="https://dashboard.anchorcorps.com/api"></div>
-			<script src="https://dashboard.anchorcorps.com/ctm-forms/ctm-forms.js" async></script>
+			<div data-anchor-form-token="<?php echo esc_attr( $atts['form_token'] ); ?>" data-api-base="https://dashboard.anchorcorps.com/api"></div>
+			<script src="https://dashboard.anchorcorps.com/anchor-forms/anchor-forms.js?v=3" async></script>
 			<p class="cta-form-disclaimer"><?php esc_html_e( 'Your information is safe with us. We never sell or share your details.', 'anchor-framework' ); ?></p>
 		</div>
 	</div>
